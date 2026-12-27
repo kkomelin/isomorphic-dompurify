@@ -66,20 +66,20 @@
     }
   },
   "dependencies": {
-    "dompurify": "^3.5.1",
-    "jsdom": "^31.0.1"
+    "dompurify": "^3.5.2",
+    "jsdom": "^31.3.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.12",
     "@types/jsdom": "^30.0.0",
     "@types/trusted-types": "^2.0.7",
-    "lefthook": "2.2.4",
-    "rimraf": "^6.1.4",
+    "lefthook": "2.3.3",
+    "rimraf": "^6.1.6",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   }
